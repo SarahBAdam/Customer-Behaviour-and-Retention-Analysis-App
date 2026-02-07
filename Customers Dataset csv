@@ -1,0 +1,8 @@
+customer_id,tenure,monthly_spend,contract_type,churn
+1,24,500,Annual,No
+2,6,300,Monthly,Yes
+3,18,450,Annual,No
+4,3,200,Monthly,Yes
+
+
+
