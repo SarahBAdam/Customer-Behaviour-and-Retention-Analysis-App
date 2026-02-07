@@ -1,0 +1,8 @@
+customer-retention-analysis/
+│
+├── data/
+│   └── customers.csv
+├── churn_analysis.py
+├── app.py
+├── requirements.txt
+└── README.md
